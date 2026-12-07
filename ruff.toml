@@ -1,0 +1,21 @@
+line-length = 100
+
+[lint]
+select = ["ALL"]
+ignore = [
+    "D",       # brakujące docstringi
+    "ANN",     # brakujące adnotacje typów
+    "CPY001",  # brak nagłówka copyright
+    "COM812",  # konfliktujący przecinek przy formatterze
+    "ISC001",  # konfliktujące łączenie stringów przy formatterze
+    "T201",    # użycie print() w CLI/demo
+    "INP001",  # brak __init__.py w katalogu głównym/testach
+    "S101",    # użycie assert
+    "ERA001",  # zakomentowany kod
+    "PLR2004", # magiczne liczby
+    "TRY003",  # komunikaty błędów bezpośrednio w raise
+    "EM101",   # literały tekstowe w wyjątkach
+    "FBT001",  # argumenty pozycyjne bool
+    "FBT002",  # domyślne wartości bool
+    "FBT003",  # wartości bool w wywołaniach
+]
